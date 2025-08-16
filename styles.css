@@ -1,0 +1,476 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    list-style: none;
+    text-decoration: none;
+}
+
+:root {
+    --main-color: #83b765;
+    --text-color: #000000;
+}
+.GoTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1000; /* Ensure it stays on top */
+    display: none; /* Initially hidden */
+}
+
+.active{
+    display: block;
+}
+
+
+
+
+header{
+    background-color: #edecea;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px; 
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000; 
+}
+nav{
+    width: 50%;
+}
+#MenuBar{
+    display: none;
+}
+
+.logo span {
+    color: var(--main-color);
+    font-weight: 600;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav li a {
+    color: var(--text-color);
+    font-weight: 100;
+    font-size: 1rem;
+
+    
+}
+
+.nav li a:hover {
+    color: var(--main-color);
+}
+
+
+
+section {
+    padding: 50px 10%;
+}
+
+.home {
+    width: 100%;
+    height: 100vh;
+    background-image: url(sofai.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    object-fit: cover;
+}
+.hero{
+    background-color: #83b765;
+}
+.hero-text {
+   width: 60%;
+}
+.hero-text h1{
+    font-size: 2.7rem;
+}
+.hero-text p{
+    font-size: 0.9rem;
+    margin: 20px 0;
+}
+
+.hero-text span{
+    color: var(--main-color);
+    
+}
+
+.btn{
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.btn:hover{
+    background-color: #6f9c4b;
+}
+
+
+
+
+.shop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heading span{
+    color: var(--main-color);
+    font-weight: 600;
+}
+
+.card-box{
+    width: 100% ;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, auto));
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    column-gap: 15px;
+    
+}
+
+.card{
+    width: 250px;
+    height: 400px;
+    margin: 20px;
+    border-radius: 15px;
+    overflow: hidden;  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.card .image {
+    width: 100%;
+    
+    height: 230px;
+    overflow: hidden;
+    
+}
+
+.card .image img {
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;   
+    object-fit: cover;
+}
+
+.title-price{
+    display:flex;
+    justify-content: space-between;
+    padding: 10px;
+   
+}
+
+.title-price h5{
+
+     color: var(--main-color);
+}
+.description{
+    padding: 0px 0px 0px 10px; 
+    font-size: 0.7rem;
+    color: #000000;
+}
+
+.icon-div{
+    display: flex;
+    justify-content: end;
+}
+
+.card .icon{
+    background-color: var(--main-color);
+    width: 30px;
+    height: 30px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    bottom: 0px;
+    right: 0px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+
+
+.about{
+    
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    
+    justify-content: center;
+    gap: 0rem;
+    
+}
+.about-image{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.about-image img{
+    
+    width: 90%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: 20px;
+    object-fit: contain;
+    
+}
+
+.about-content{
+    padding: 2px;
+    flex:1;
+}
+
+.about-content h1{
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+.about-content p{
+    font-size: 0.9rem;
+    color: #000000;
+    margin: 20px 0px 50px 0px;
+}
+.about-content h3{
+    font-size: 1.2rem;
+    color: var(--main-color);
+}
+
+
+
+.Brand {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, auto));
+    justify-content: space-evenly;   /* ✅ centre chaque logo horizontalement */
+    align-items: center;     /* ✅ centre verticalement dans sa cellule */
+    padding: 50px 0;
+    gap: 20px;
+}
+
+.Brand img {
+    width: 100px;            /* ✅ fixe une largeur pour uniformiser les logos */
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.Brand img:hover {
+    filter: grayscale(0);
+    transform: scale(1.1);
+}
+
+
+
+
+.contact {
+    background-color: antiquewhite;
+    background-image: url(bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 50px 0;
+    gap: 20px;
+}
+
+.contact-input{
+    background-color: aqua;
+    display: flex;
+}
+
+.contact-input input{
+    width: 300px;
+    height: 41px;
+    border: none;
+    padding: 10px;
+    outline: none;
+}
+
+.contact-input a{
+    display: inline-block;
+    border-radius: 0%;
+    text-transform: uppercase;
+}
+
+
+.footer {
+    
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.element{
+    flex:1;
+}
+
+.element p{
+    color: var(--text-color);
+    font-size: 0.6rem;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.element h3{
+    color: var(--main-color);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.element span{
+    color: var(--text-color);
+    font-weight: 600;
+}
+.element p:hover{
+    color: var(--main-color);
+    
+}
+
+
+
+
+
+@media (max-width: 1050px) {
+    
+    nav{
+        position: absolute;
+        top: -1000%;
+        display: flex;
+        flex-direction: column;
+        right: 0;
+        left: 0;
+        background-color: #ffffff;
+        width: 100%;
+        box-shadow: 1px;
+        transition: width 1s ease;
+    }
+    #MenuBar{
+        display: initial;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .menuactive{
+        top:100%;
+    }
+    
+
+    .home{
+        padding: 0px;
+
+    }
+    
+    .hero-text{
+        transform: scale(0.8);
+
+    }
+
+    .about{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-input input{
+    width: 150px;
+    
+}
+
+}
+
+
+
+
+
+
+.categorie{
+    margin: 20px 10px 10px 10px;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap:20px;
+    flex-wrap: wrap;
+    
+
+}
+.categorie h4{
+    font-size: 1.5rem;
+    color: #6f9c4b;
+
+}
+
+.categorie-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+
+.cat{
+    padding: 3px 10px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: #000000 1px solid;
+    font-size: 0.99rem;
+}
+.cat:hover{
+    background-color:#83b765 ;
+    color: #fff;
+    scale: 1.1;
+}
+
+
+.cat.active-cat {
+    background-color: #83b765;
+    color: #fff;
+}
